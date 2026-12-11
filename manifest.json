@@ -1,0 +1,19 @@
+{
+    "name": "COCOON 코쿤",
+    "short_name": "코쿤",
+    "description": "코쿤 — 귀찮은 일은 내가 할게. 출퇴근 한 번 누르면 퇴근 시각을 알려 주는 오리너구리 비서.",
+    "lang": "ko",
+    "start_url": ".",
+    "scope": ".",
+    "display": "standalone",
+    "background_color": "#FBF5E9",
+    "theme_color": "#FBF5E9",
+    "orientation": "any",
+    "prefer_related_applications": false,
+    "icons": [
+        {"src": "icons/Icon-192.png", "sizes": "192x192", "type": "image/png"},
+        {"src": "icons/Icon-512.png", "sizes": "512x512", "type": "image/png"},
+        {"src": "icons/Icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+        {"src": "icons/Icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    ]
+}

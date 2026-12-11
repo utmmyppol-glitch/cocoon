@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <ellipse cx="182" cy="180" rx="40" ry="19" transform="rotate(-24 182 180)" fill="#7C5C4B" stroke="#3E2A20" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="88" cy="212" rx="20" ry="9" fill="#7C5C4B" stroke="#3E2A20" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="136" cy="212" rx="20" ry="9" fill="#7C5C4B" stroke="#3E2A20" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M112 44 C150 44 172 80 176 130 C180 180 156 210 112 210 C68 210 44 180 48 130 C52 80 74 44 112 44 Z" fill="#B88D66" stroke="#3E2A20" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="112" cy="172" rx="38" ry="28" fill="#EEDDC2"/>
+  <path d="M64 74 C66 26 140 20 168 46 C184 60 190 72 192 82 C172 64 160 62 156 72 Q112 54 64 74 Z" fill="#CFC6E6" stroke="#3E2A20" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="194" cy="88" r="10" fill="#FFFDF8" stroke="#3E2A20" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M72 87 Q82 99 92 87" fill="none" stroke="#3E2A20" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M132 87 Q142 99 152 87" fill="none" stroke="#3E2A20" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M80 102 H144 C158 102 166 112 166 123 C166 132 158 138 148 138 H76 C66 138 58 132 58 123 C58 112 66 102 80 102 Z" fill="#7C5C4B" stroke="#3E2A20" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M72 127 Q112 133 152 127" fill="none" stroke="#3E2A20" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="102" cy="113" r="2.5" fill="#3E2A20"/>
+  <circle cx="122" cy="113" r="2.5" fill="#3E2A20"/>
+  <path d="M56 142 L50 172" fill="none" stroke="#3E2A20" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M56 142 L50 172" fill="none" stroke="#B88D66" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M168 142 L174 172" fill="none" stroke="#3E2A20" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M168 142 L174 172" fill="none" stroke="#B88D66" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M186 30 h18 l-18 20 h18" fill="none" stroke="#7A5A48" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M212 6 h12 l-12 13 h12" fill="none" stroke="#7A5A48" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
